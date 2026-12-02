@@ -8,8 +8,8 @@ import os
 
 
 
-api_id = ???                              #Замени на свой https://my.telegram.org/apps
-api_hash = '???'   #Замени на свой https://my.telegram.org/apps
+api_id = ???                              #Замени на свой
+api_hash = '???'   #Замени на свой
 
 
 
